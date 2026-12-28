@@ -1,1 +1,11 @@
-{}
+{
+  "title": "Lootsafe",
+  "description": "Маркетплейс игровой валюты для геймеров с эскроу-защитой, прозрачными сроками доставки и безопасной оплатой Robux, V-Bucks и других валют.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
